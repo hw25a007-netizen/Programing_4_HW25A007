@@ -1,0 +1,2725 @@
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+Running : 
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+Running : 
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+Running : 
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+Running : 
+Running : %s
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+Running : %s
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+Running : %Y/%m/%d %H:%M time.struct_time(tm_year=2026, tm_mon=10, tm_mday=27, tm_hour=11, tm_min=37, tm_sec=1, tm_wday=1, tm_yday=300, tm_isdst=-1)
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+Running : %Y/%m/%d %H:%M time.struct_time(tm_year=2026, tm_mon=10, tm_mday=27, tm_hour=11, tm_min=38, tm_sec=0, tm_wday=1, tm_yday=300, tm_isdst=-1)
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:39 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:40 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:41 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:42 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:43 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:44 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:45 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:46 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(5, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:47 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(5, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:48 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(5, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:49 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(5, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:50 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(5, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:51 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(5, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:52 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(5, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:53 =========>
+(1, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(3, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(4, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(5, 'テストタスク', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 11:54 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'%s',%d,'%s',NULL)",name,priority,remind)
+TypeError: CMySQLCursor.execute() takes from 2 to 4 positional arguments but 5 were given
+
+<======= Running : 2026/10/27 11:55 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'%s',%d,'%s',NULL)",name,priority,remind)
+TypeError: CMySQLCursor.execute() takes from 2 to 4 positional arguments but 5 were given
+
+<======= Running : 2026/10/27 11:56 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'%s',%d,'%s',NULL)",name,priority,remind)
+TypeError: CMySQLCursor.execute() takes from 2 to 4 positional arguments but 5 were given
+
+<======= Running : 2026/10/27 11:57 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'%s',%d,'%s',NULL)",name,priority,remind)
+TypeError: CMySQLCursor.execute() takes from 2 to 4 positional arguments but 5 were given
+
+<======= Running : 2026/10/27 11:58 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'%s',%d,'%s',NULL)",name,priority,remind)
+TypeError: CMySQLCursor.execute() takes from 2 to 4 positional arguments but 5 were given
+
+<======= Running : 2026/10/27 11:59 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'%s',%d,'%s',NULL)",name,priority,remind)
+TypeError: CMySQLCursor.execute() takes from 2 to 4 positional arguments but 5 were given
+
+<======= Running : 2026/10/27 12:00 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'%s',%d,'%s',NULL)",name,priority,remind)
+TypeError: CMySQLCursor.execute() takes from 2 to 4 positional arguments but 5 were given
+
+<======= Running : 2026/10/27 12:01 =========>
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 772, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '},'{remind}',NULL)' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'{name}',{priority},'{remind}',NULL)")
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/cursor_cext.py", line 353, in execute
+    self._connection.cmd_query(
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 781, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '},'{remind}',NULL)' at line 1
+
+<======= Running : 2026/10/27 12:02 =========>
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 772, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '},'{remind}',NULL)' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 95, in <module>
+    mysql_AddTask("test",2,"2026-10-25-12-30-00")
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 51, in mysql_AddTask
+    cursor.execute("INSERT INTO Tasks VALUES(NULL,'{name}',{priority},'{remind}',NULL)")
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/cursor_cext.py", line 353, in execute
+    self._connection.cmd_query(
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 781, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '},'{remind}',NULL)' at line 1
+
+<======= Running : 2026/10/27 12:03 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:04 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:05 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:06 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:07 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:08 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:09 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:10 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:11 =========>
+(1, 'extend', 3, datetime.datetime(2026, 10, 31, 12, 0), None)
+(2, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:12 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+(2, 'extend', 3, datetime.datetime(2026, 10, 31, 12, 0), None)
+(3, 'extend2', 1, datetime.datetime(2026, 10, 31, 12, 0), None)
+end
+
+<======= Running : 2026/10/27 12:13 =========>
+(1, 'extend', 3, datetime.datetime(2026, 10, 31, 12, 0), None)
+(2, 'extend2', 1, datetime.datetime(2026, 10, 31, 12, 0), None)
+(3, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:14 =========>
+(1, 'extend', 3, datetime.datetime(2026, 10, 31, 12, 0), None)
+(2, 'extend2', 1, datetime.datetime(2026, 10, 31, 12, 0), None)
+(3, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:15 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:16 =========>
+(1, 'extend', 3, datetime.datetime(2026, 10, 31, 12, 0), None)
+(2, 'extend2', 1, datetime.datetime(2026, 10, 31, 12, 0), None)
+(3, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<======= Running : 2026/10/27 12:17 =========>
+(1, 'extend', 3, datetime.datetime(2026, 10, 31, 12, 0), None)
+(2, 'extend2', 1, datetime.datetime(2026, 10, 31, 12, 0), None)
+(3, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 12:20 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 12:21 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 12:22 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 12:34 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 12:47 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 12:48 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 12:50 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 13:13 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 13:20 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 13:21 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/10/27 13:22 =========>
+(1, 'test', 2, datetime.datetime(2026, 10, 25, 12, 30), None)
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:07 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/制作/programing4/sqlAction.py", line 84, in mysql_RemindCheck
+    return query
+           ^^^^^
+UnboundLocalError: cannot access local variable 'query' where it is not associated with a value
+
+<======= Running : 2026/11/02 16:08 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/制作/programing4/sqlAction.py", line 84, in mysql_RemindCheck
+    return query
+           ^^^^^
+UnboundLocalError: cannot access local variable 'query' where it is not associated with a value
+
+<======= Running : 2026/11/02 16:09 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/制作/programing4/sqlAction.py", line 84, in mysql_RemindCheck
+    return query
+           ^^^^^
+UnboundLocalError: cannot access local variable 'query' where it is not associated with a value
+
+<======= Running : 2026/11/02 16:10 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/制作/programing4/sqlAction.py", line 84, in mysql_RemindCheck
+    return query
+           ^^^^^
+UnboundLocalError: cannot access local variable 'query' where it is not associated with a value
+
+<======= Running : 2026/11/02 16:11 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/制作/programing4/sqlAction.py", line 84, in mysql_RemindCheck
+    return query
+           ^^^^^
+UnboundLocalError: cannot access local variable 'query' where it is not associated with a value
+
+<======= Running : 2026/11/02 16:12 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:13 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:14 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:15 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:16 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:17 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:18 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:19 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:20 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:21 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:22 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(sqlAction.mysql_RemindCheck())
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:23 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+('', '', '', '')
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(print(sqlAction.mysql_RemindCheck()))
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:24 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+('', 'aaa', '', '')
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    send_notification(print(sqlAction.mysql_RemindCheck()))
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:25 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+aaa
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 68, in <module>
+    send_notification(tapple)
+TypeError: send_notification() missing 1 required positional argument: 'message'
+
+<======= Running : 2026/11/02 16:26 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:27 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:28 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:29 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:30 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:31 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:32 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(207, 'キチゲ解法', 2, datetime.datetime(2026, 11, 2, 16, 32), datetime.datetime(2026, 11, 2, 16, 31, 8))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:33 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(207, 'キチゲ解法', 2, datetime.datetime(2026, 11, 2, 16, 32), datetime.datetime(2026, 11, 2, 16, 31, 8))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:34 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(207, 'キチゲ解法', 2, datetime.datetime(2026, 11, 2, 16, 32), datetime.datetime(2026, 11, 2, 16, 31, 8))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:35 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(207, 'キチゲ解法', 2, datetime.datetime(2026, 11, 2, 16, 32), datetime.datetime(2026, 11, 2, 16, 31, 8))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:36 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(207, 'キチゲ解法', 2, datetime.datetime(2026, 11, 2, 16, 32), datetime.datetime(2026, 11, 2, 16, 31, 8))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:37 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(207, 'キチゲ解法', 2, datetime.datetime(2026, 11, 2, 16, 32), datetime.datetime(2026, 11, 2, 16, 31, 8))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:38 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+end
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:39 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+end
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:40 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+end
+2026-11-04-15-15
+2026-11-2-16-40
+2026-11-10-15-15
+2026-11-2-16-40
+2026-11-07-16-03
+2026-11-2-16-40
+2026-11-02-16-08
+2026-11-2-16-40
+2026-11-02-16-38
+2026-11-2-16-40
+2026-11-02-16-39
+2026-11-2-16-40
+2026-11-02-16-40
+2026-11-2-16-40
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:41 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+end
+2026-11-04-15-15
+2026-11-2-16-41
+2026-11-10-15-15
+2026-11-2-16-41
+2026-11-07-16-03
+2026-11-2-16-41
+2026-11-02-16-08
+2026-11-2-16-41
+2026-11-02-16-38
+2026-11-2-16-41
+2026-11-02-16-39
+2026-11-2-16-41
+2026-11-02-16-41
+2026-11-2-16-41
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:42 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+end
+2026-11-04-15-15
+2026-11-2-16-42
+2026-11-10-15-15
+2026-11-2-16-42
+2026-11-07-16-03
+2026-11-2-16-42
+2026-11-02-16-08
+2026-11-2-16-42
+2026-11-02-16-38
+2026-11-2-16-42
+2026-11-02-16-39
+2026-11-2-16-42
+2026-11-02-16-42
+2026-11-2-16-42
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:43 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+end
+2026-11-04-15-15
+2026-11-02-16-43
+2026-11-10-15-15
+2026-11-02-16-43
+2026-11-07-16-03
+2026-11-02-16-43
+2026-11-02-16-08
+2026-11-02-16-43
+2026-11-02-16-38
+2026-11-02-16-43
+2026-11-02-16-39
+2026-11-02-16-43
+2026-11-02-16-43
+2026-11-02-16-43
+('通知テスト', 2, datetime.datetime(2026, 11, 2, 16, 43), 'Sosumi')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:44 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+end
+2026-11-04-15-15
+2026-11-02-16-44
+2026-11-10-15-15
+2026-11-02-16-44
+2026-11-07-16-03
+2026-11-02-16-44
+2026-11-02-16-08
+2026-11-02-16-44
+2026-11-02-16-38
+2026-11-02-16-44
+2026-11-02-16-39
+2026-11-02-16-44
+2026-11-02-16-44
+2026-11-02-16-44
+2026-11-02-16-44
+2026-11-02-16-44
+('通知テスト', 2, datetime.datetime(2026, 11, 2, 16, 44), 'Sosumi')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:45 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    tapple = sqlAction.mysql_RemindCheck()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/制作/programing4/sqlAction.py", line 72, in mysql_RemindCheck
+    results = cursor.fetchall()
+              ^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/cursor_cext.py", line 668, in fetchall
+    self._check_executed()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/cursor_cext.py", line 219, in _check_executed
+    raise InterfaceError(ERR_NO_RESULT_TO_FETCH)
+mysql.connector.errors.InterfaceError: No result set to fetch from
+
+<======= Running : 2026/11/02 16:46 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+end
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/制作/programing4/noticeTest.py", line 66, in <module>
+    tapple = sqlAction.mysql_RemindCheck()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/制作/programing4/sqlAction.py", line 72, in mysql_RemindCheck
+    results = cursor.fetchall()
+              ^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/cursor_cext.py", line 668, in fetchall
+    self._check_executed()
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/cursor_cext.py", line 219, in _check_executed
+    raise InterfaceError(ERR_NO_RESULT_TO_FETCH)
+mysql.connector.errors.InterfaceError: No result set to fetch from
+
+<======= Running : 2026/11/02 16:47 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-47
+2026-11-10-15-15
+2026-11-02-16-47
+2026-11-07-16-03
+2026-11-02-16-47
+2026-11-02-16-08
+2026-11-02-16-47
+2026-11-02-16-38
+2026-11-02-16-47
+2026-11-02-16-39
+2026-11-02-16-47
+2026-11-02-16-44
+2026-11-02-16-47
+2026-11-02-16-46
+2026-11-02-16-47
+2026-11-02-16-47
+2026-11-02-16-47
+('あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), 'Sosumi')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:48 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-48
+2026-11-10-15-15
+2026-11-02-16-48
+2026-11-07-16-03
+2026-11-02-16-48
+2026-11-02-16-08
+2026-11-02-16-48
+2026-11-02-16-38
+2026-11-02-16-48
+2026-11-02-16-39
+2026-11-02-16-48
+2026-11-02-16-44
+2026-11-02-16-48
+2026-11-02-16-46
+2026-11-02-16-48
+2026-11-02-16-47
+2026-11-02-16-48
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:49 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-49
+2026-11-10-15-15
+2026-11-02-16-49
+2026-11-07-16-03
+2026-11-02-16-49
+2026-11-02-16-08
+2026-11-02-16-49
+2026-11-02-16-38
+2026-11-02-16-49
+2026-11-02-16-39
+2026-11-02-16-49
+2026-11-02-16-44
+2026-11-02-16-49
+2026-11-02-16-46
+2026-11-02-16-49
+2026-11-02-16-47
+2026-11-02-16-49
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:50 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-50
+2026-11-10-15-15
+2026-11-02-16-50
+2026-11-07-16-03
+2026-11-02-16-50
+2026-11-02-16-08
+2026-11-02-16-50
+2026-11-02-16-38
+2026-11-02-16-50
+2026-11-02-16-39
+2026-11-02-16-50
+2026-11-02-16-44
+2026-11-02-16-50
+2026-11-02-16-46
+2026-11-02-16-50
+2026-11-02-16-47
+2026-11-02-16-50
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:51 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-51
+2026-11-10-15-15
+2026-11-02-16-51
+2026-11-07-16-03
+2026-11-02-16-51
+2026-11-02-16-08
+2026-11-02-16-51
+2026-11-02-16-38
+2026-11-02-16-51
+2026-11-02-16-39
+2026-11-02-16-51
+2026-11-02-16-44
+2026-11-02-16-51
+2026-11-02-16-46
+2026-11-02-16-51
+2026-11-02-16-47
+2026-11-02-16-51
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:52 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-52
+2026-11-10-15-15
+2026-11-02-16-52
+2026-11-07-16-03
+2026-11-02-16-52
+2026-11-02-16-08
+2026-11-02-16-52
+2026-11-02-16-38
+2026-11-02-16-52
+2026-11-02-16-39
+2026-11-02-16-52
+2026-11-02-16-44
+2026-11-02-16-52
+2026-11-02-16-46
+2026-11-02-16-52
+2026-11-02-16-47
+2026-11-02-16-52
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:53 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-53
+2026-11-10-15-15
+2026-11-02-16-53
+2026-11-07-16-03
+2026-11-02-16-53
+2026-11-02-16-08
+2026-11-02-16-53
+2026-11-02-16-38
+2026-11-02-16-53
+2026-11-02-16-39
+2026-11-02-16-53
+2026-11-02-16-44
+2026-11-02-16-53
+2026-11-02-16-46
+2026-11-02-16-53
+2026-11-02-16-47
+2026-11-02-16-53
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:54 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-54
+2026-11-10-15-15
+2026-11-02-16-54
+2026-11-07-16-03
+2026-11-02-16-54
+2026-11-02-16-08
+2026-11-02-16-54
+2026-11-02-16-38
+2026-11-02-16-54
+2026-11-02-16-39
+2026-11-02-16-54
+2026-11-02-16-44
+2026-11-02-16-54
+2026-11-02-16-46
+2026-11-02-16-54
+2026-11-02-16-47
+2026-11-02-16-54
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:55 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-55
+2026-11-10-15-15
+2026-11-02-16-55
+2026-11-07-16-03
+2026-11-02-16-55
+2026-11-02-16-08
+2026-11-02-16-55
+2026-11-02-16-38
+2026-11-02-16-55
+2026-11-02-16-39
+2026-11-02-16-55
+2026-11-02-16-44
+2026-11-02-16-55
+2026-11-02-16-46
+2026-11-02-16-55
+2026-11-02-16-47
+2026-11-02-16-55
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:56 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-56
+2026-11-10-15-15
+2026-11-02-16-56
+2026-11-07-16-03
+2026-11-02-16-56
+2026-11-02-16-08
+2026-11-02-16-56
+2026-11-02-16-38
+2026-11-02-16-56
+2026-11-02-16-39
+2026-11-02-16-56
+2026-11-02-16-44
+2026-11-02-16-56
+2026-11-02-16-46
+2026-11-02-16-56
+2026-11-02-16-47
+2026-11-02-16-56
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:57 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-57
+2026-11-10-15-15
+2026-11-02-16-57
+2026-11-07-16-03
+2026-11-02-16-57
+2026-11-02-16-08
+2026-11-02-16-57
+2026-11-02-16-38
+2026-11-02-16-57
+2026-11-02-16-39
+2026-11-02-16-57
+2026-11-02-16-44
+2026-11-02-16-57
+2026-11-02-16-46
+2026-11-02-16-57
+2026-11-02-16-47
+2026-11-02-16-57
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:58 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-58
+2026-11-10-15-15
+2026-11-02-16-58
+2026-11-07-16-03
+2026-11-02-16-58
+2026-11-02-16-08
+2026-11-02-16-58
+2026-11-02-16-38
+2026-11-02-16-58
+2026-11-02-16-39
+2026-11-02-16-58
+2026-11-02-16-44
+2026-11-02-16-58
+2026-11-02-16-46
+2026-11-02-16-58
+2026-11-02-16-47
+2026-11-02-16-58
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 16:59 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-16-59
+2026-11-10-15-15
+2026-11-02-16-59
+2026-11-07-16-03
+2026-11-02-16-59
+2026-11-02-16-08
+2026-11-02-16-59
+2026-11-02-16-38
+2026-11-02-16-59
+2026-11-02-16-39
+2026-11-02-16-59
+2026-11-02-16-44
+2026-11-02-16-59
+2026-11-02-16-46
+2026-11-02-16-59
+2026-11-02-16-47
+2026-11-02-16-59
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 17:00 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-17-00
+2026-11-10-15-15
+2026-11-02-17-00
+2026-11-07-16-03
+2026-11-02-17-00
+2026-11-02-16-08
+2026-11-02-17-00
+2026-11-02-16-38
+2026-11-02-17-00
+2026-11-02-16-39
+2026-11-02-17-00
+2026-11-02-16-44
+2026-11-02-17-00
+2026-11-02-16-46
+2026-11-02-17-00
+2026-11-02-16-47
+2026-11-02-17-00
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 17:02 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-17-02
+2026-11-10-15-15
+2026-11-02-17-02
+2026-11-07-16-03
+2026-11-02-17-02
+2026-11-02-16-08
+2026-11-02-17-02
+2026-11-02-16-38
+2026-11-02-17-02
+2026-11-02-16-39
+2026-11-02-17-02
+2026-11-02-16-44
+2026-11-02-17-02
+2026-11-02-16-46
+2026-11-02-17-02
+2026-11-02-16-47
+2026-11-02-17-02
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 17:03 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-17-03
+2026-11-10-15-15
+2026-11-02-17-03
+2026-11-07-16-03
+2026-11-02-17-03
+2026-11-02-16-08
+2026-11-02-17-03
+2026-11-02-16-38
+2026-11-02-17-03
+2026-11-02-16-39
+2026-11-02-17-03
+2026-11-02-16-44
+2026-11-02-17-03
+2026-11-02-16-46
+2026-11-02-17-03
+2026-11-02-16-47
+2026-11-02-17-03
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 17:07 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-17-07
+2026-11-10-15-15
+2026-11-02-17-07
+2026-11-07-16-03
+2026-11-02-17-07
+2026-11-02-16-08
+2026-11-02-17-07
+2026-11-02-16-38
+2026-11-02-17-07
+2026-11-02-16-39
+2026-11-02-17-07
+2026-11-02-16-44
+2026-11-02-17-07
+2026-11-02-16-46
+2026-11-02-17-07
+2026-11-02-16-47
+2026-11-02-17-07
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 17:08 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-17-08
+2026-11-10-15-15
+2026-11-02-17-08
+2026-11-07-16-03
+2026-11-02-17-08
+2026-11-02-16-08
+2026-11-02-17-08
+2026-11-02-16-38
+2026-11-02-17-08
+2026-11-02-16-39
+2026-11-02-17-08
+2026-11-02-16-44
+2026-11-02-17-08
+2026-11-02-16-46
+2026-11-02-17-08
+2026-11-02-16-47
+2026-11-02-17-08
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/02 17:09 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-02-17-09
+2026-11-10-15-15
+2026-11-02-17-09
+2026-11-07-16-03
+2026-11-02-17-09
+2026-11-02-16-08
+2026-11-02-17-09
+2026-11-02-16-38
+2026-11-02-17-09
+2026-11-02-16-39
+2026-11-02-17-09
+2026-11-02-16-44
+2026-11-02-17-09
+2026-11-02-16-46
+2026-11-02-17-09
+2026-11-02-16-47
+2026-11-02-17-09
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 02:13 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-02-13
+2026-11-10-15-15
+2026-11-03-02-13
+2026-11-07-16-03
+2026-11-03-02-13
+2026-11-02-16-08
+2026-11-03-02-13
+2026-11-02-16-38
+2026-11-03-02-13
+2026-11-02-16-39
+2026-11-03-02-13
+2026-11-02-16-44
+2026-11-03-02-13
+2026-11-02-16-46
+2026-11-03-02-13
+2026-11-02-16-47
+2026-11-03-02-13
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 03:58 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-03-58
+2026-11-10-15-15
+2026-11-03-03-58
+2026-11-07-16-03
+2026-11-03-03-58
+2026-11-02-16-08
+2026-11-03-03-58
+2026-11-02-16-38
+2026-11-03-03-58
+2026-11-02-16-39
+2026-11-03-03-58
+2026-11-02-16-44
+2026-11-03-03-58
+2026-11-02-16-46
+2026-11-03-03-58
+2026-11-02-16-47
+2026-11-03-03-58
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 05:59 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-05-59
+2026-11-10-15-15
+2026-11-03-05-59
+2026-11-07-16-03
+2026-11-03-05-59
+2026-11-02-16-08
+2026-11-03-05-59
+2026-11-02-16-38
+2026-11-03-05-59
+2026-11-02-16-39
+2026-11-03-05-59
+2026-11-02-16-44
+2026-11-03-05-59
+2026-11-02-16-46
+2026-11-03-05-59
+2026-11-02-16-47
+2026-11-03-05-59
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 08:01 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-08-01
+2026-11-10-15-15
+2026-11-03-08-01
+2026-11-07-16-03
+2026-11-03-08-01
+2026-11-02-16-08
+2026-11-03-08-01
+2026-11-02-16-38
+2026-11-03-08-01
+2026-11-02-16-39
+2026-11-03-08-01
+2026-11-02-16-44
+2026-11-03-08-01
+2026-11-02-16-46
+2026-11-03-08-01
+2026-11-02-16-47
+2026-11-03-08-01
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 09:02 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-09-02
+2026-11-10-15-15
+2026-11-03-09-02
+2026-11-07-16-03
+2026-11-03-09-02
+2026-11-02-16-08
+2026-11-03-09-02
+2026-11-02-16-38
+2026-11-03-09-02
+2026-11-02-16-39
+2026-11-03-09-02
+2026-11-02-16-44
+2026-11-03-09-02
+2026-11-02-16-46
+2026-11-03-09-02
+2026-11-02-16-47
+2026-11-03-09-02
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 09:23 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-09-23
+2026-11-10-15-15
+2026-11-03-09-23
+2026-11-07-16-03
+2026-11-03-09-23
+2026-11-02-16-08
+2026-11-03-09-23
+2026-11-02-16-38
+2026-11-03-09-23
+2026-11-02-16-39
+2026-11-03-09-23
+2026-11-02-16-44
+2026-11-03-09-23
+2026-11-02-16-46
+2026-11-03-09-23
+2026-11-02-16-47
+2026-11-03-09-23
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:46 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-46
+2026-11-10-15-15
+2026-11-03-10-46
+2026-11-07-16-03
+2026-11-03-10-46
+2026-11-02-16-08
+2026-11-03-10-46
+2026-11-02-16-38
+2026-11-03-10-46
+2026-11-02-16-39
+2026-11-03-10-46
+2026-11-02-16-44
+2026-11-03-10-46
+2026-11-02-16-46
+2026-11-03-10-46
+2026-11-02-16-47
+2026-11-03-10-46
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:49 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-49
+2026-11-10-15-15
+2026-11-03-10-49
+2026-11-07-16-03
+2026-11-03-10-49
+2026-11-02-16-08
+2026-11-03-10-49
+2026-11-02-16-38
+2026-11-03-10-49
+2026-11-02-16-39
+2026-11-03-10-49
+2026-11-02-16-44
+2026-11-03-10-49
+2026-11-02-16-46
+2026-11-03-10-49
+2026-11-02-16-47
+2026-11-03-10-49
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:50 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-50
+2026-11-10-15-15
+2026-11-03-10-50
+2026-11-07-16-03
+2026-11-03-10-50
+2026-11-02-16-08
+2026-11-03-10-50
+2026-11-02-16-38
+2026-11-03-10-50
+2026-11-02-16-39
+2026-11-03-10-50
+2026-11-02-16-44
+2026-11-03-10-50
+2026-11-02-16-46
+2026-11-03-10-50
+2026-11-02-16-47
+2026-11-03-10-50
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:51 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-51
+2026-11-10-15-15
+2026-11-03-10-51
+2026-11-07-16-03
+2026-11-03-10-51
+2026-11-02-16-08
+2026-11-03-10-51
+2026-11-02-16-38
+2026-11-03-10-51
+2026-11-02-16-39
+2026-11-03-10-51
+2026-11-02-16-44
+2026-11-03-10-51
+2026-11-02-16-46
+2026-11-03-10-51
+2026-11-02-16-47
+2026-11-03-10-51
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:52 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-52
+2026-11-10-15-15
+2026-11-03-10-52
+2026-11-07-16-03
+2026-11-03-10-52
+2026-11-02-16-08
+2026-11-03-10-52
+2026-11-02-16-38
+2026-11-03-10-52
+2026-11-02-16-39
+2026-11-03-10-52
+2026-11-02-16-44
+2026-11-03-10-52
+2026-11-02-16-46
+2026-11-03-10-52
+2026-11-02-16-47
+2026-11-03-10-52
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:53 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-53
+2026-11-10-15-15
+2026-11-03-10-53
+2026-11-07-16-03
+2026-11-03-10-53
+2026-11-02-16-08
+2026-11-03-10-53
+2026-11-02-16-38
+2026-11-03-10-53
+2026-11-02-16-39
+2026-11-03-10-53
+2026-11-02-16-44
+2026-11-03-10-53
+2026-11-02-16-46
+2026-11-03-10-53
+2026-11-02-16-47
+2026-11-03-10-53
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:54 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-54
+2026-11-10-15-15
+2026-11-03-10-54
+2026-11-07-16-03
+2026-11-03-10-54
+2026-11-02-16-08
+2026-11-03-10-54
+2026-11-02-16-38
+2026-11-03-10-54
+2026-11-02-16-39
+2026-11-03-10-54
+2026-11-02-16-44
+2026-11-03-10-54
+2026-11-02-16-46
+2026-11-03-10-54
+2026-11-02-16-47
+2026-11-03-10-54
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:55 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-55
+2026-11-10-15-15
+2026-11-03-10-55
+2026-11-07-16-03
+2026-11-03-10-55
+2026-11-02-16-08
+2026-11-03-10-55
+2026-11-02-16-38
+2026-11-03-10-55
+2026-11-02-16-39
+2026-11-03-10-55
+2026-11-02-16-44
+2026-11-03-10-55
+2026-11-02-16-46
+2026-11-03-10-55
+2026-11-02-16-47
+2026-11-03-10-55
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:56 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-56
+2026-11-10-15-15
+2026-11-03-10-56
+2026-11-07-16-03
+2026-11-03-10-56
+2026-11-02-16-08
+2026-11-03-10-56
+2026-11-02-16-38
+2026-11-03-10-56
+2026-11-02-16-39
+2026-11-03-10-56
+2026-11-02-16-44
+2026-11-03-10-56
+2026-11-02-16-46
+2026-11-03-10-56
+2026-11-02-16-47
+2026-11-03-10-56
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:57 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-57
+2026-11-10-15-15
+2026-11-03-10-57
+2026-11-07-16-03
+2026-11-03-10-57
+2026-11-02-16-08
+2026-11-03-10-57
+2026-11-02-16-38
+2026-11-03-10-57
+2026-11-02-16-39
+2026-11-03-10-57
+2026-11-02-16-44
+2026-11-03-10-57
+2026-11-02-16-46
+2026-11-03-10-57
+2026-11-02-16-47
+2026-11-03-10-57
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:58 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-58
+2026-11-10-15-15
+2026-11-03-10-58
+2026-11-07-16-03
+2026-11-03-10-58
+2026-11-02-16-08
+2026-11-03-10-58
+2026-11-02-16-38
+2026-11-03-10-58
+2026-11-02-16-39
+2026-11-03-10-58
+2026-11-02-16-44
+2026-11-03-10-58
+2026-11-02-16-46
+2026-11-03-10-58
+2026-11-02-16-47
+2026-11-03-10-58
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 10:59 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-10-59
+2026-11-10-15-15
+2026-11-03-10-59
+2026-11-07-16-03
+2026-11-03-10-59
+2026-11-02-16-08
+2026-11-03-10-59
+2026-11-02-16-38
+2026-11-03-10-59
+2026-11-02-16-39
+2026-11-03-10-59
+2026-11-02-16-44
+2026-11-03-10-59
+2026-11-02-16-46
+2026-11-03-10-59
+2026-11-02-16-47
+2026-11-03-10-59
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:00 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-00
+2026-11-10-15-15
+2026-11-03-11-00
+2026-11-07-16-03
+2026-11-03-11-00
+2026-11-02-16-08
+2026-11-03-11-00
+2026-11-02-16-38
+2026-11-03-11-00
+2026-11-02-16-39
+2026-11-03-11-00
+2026-11-02-16-44
+2026-11-03-11-00
+2026-11-02-16-46
+2026-11-03-11-00
+2026-11-02-16-47
+2026-11-03-11-00
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:01 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-01
+2026-11-10-15-15
+2026-11-03-11-01
+2026-11-07-16-03
+2026-11-03-11-01
+2026-11-02-16-08
+2026-11-03-11-01
+2026-11-02-16-38
+2026-11-03-11-01
+2026-11-02-16-39
+2026-11-03-11-01
+2026-11-02-16-44
+2026-11-03-11-01
+2026-11-02-16-46
+2026-11-03-11-01
+2026-11-02-16-47
+2026-11-03-11-01
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:02 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-02
+2026-11-10-15-15
+2026-11-03-11-02
+2026-11-07-16-03
+2026-11-03-11-02
+2026-11-02-16-08
+2026-11-03-11-02
+2026-11-02-16-38
+2026-11-03-11-02
+2026-11-02-16-39
+2026-11-03-11-02
+2026-11-02-16-44
+2026-11-03-11-02
+2026-11-02-16-46
+2026-11-03-11-02
+2026-11-02-16-47
+2026-11-03-11-02
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:03 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-03
+2026-11-10-15-15
+2026-11-03-11-03
+2026-11-07-16-03
+2026-11-03-11-03
+2026-11-02-16-08
+2026-11-03-11-03
+2026-11-02-16-38
+2026-11-03-11-03
+2026-11-02-16-39
+2026-11-03-11-03
+2026-11-02-16-44
+2026-11-03-11-03
+2026-11-02-16-46
+2026-11-03-11-03
+2026-11-02-16-47
+2026-11-03-11-03
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:04 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-04
+2026-11-10-15-15
+2026-11-03-11-04
+2026-11-07-16-03
+2026-11-03-11-04
+2026-11-02-16-08
+2026-11-03-11-04
+2026-11-02-16-38
+2026-11-03-11-04
+2026-11-02-16-39
+2026-11-03-11-04
+2026-11-02-16-44
+2026-11-03-11-04
+2026-11-02-16-46
+2026-11-03-11-04
+2026-11-02-16-47
+2026-11-03-11-04
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:05 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-05
+2026-11-10-15-15
+2026-11-03-11-05
+2026-11-07-16-03
+2026-11-03-11-05
+2026-11-02-16-08
+2026-11-03-11-05
+2026-11-02-16-38
+2026-11-03-11-05
+2026-11-02-16-39
+2026-11-03-11-05
+2026-11-02-16-44
+2026-11-03-11-05
+2026-11-02-16-46
+2026-11-03-11-05
+2026-11-02-16-47
+2026-11-03-11-05
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:06 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-06
+2026-11-10-15-15
+2026-11-03-11-06
+2026-11-07-16-03
+2026-11-03-11-06
+2026-11-02-16-08
+2026-11-03-11-06
+2026-11-02-16-38
+2026-11-03-11-06
+2026-11-02-16-39
+2026-11-03-11-06
+2026-11-02-16-44
+2026-11-03-11-06
+2026-11-02-16-46
+2026-11-03-11-06
+2026-11-02-16-47
+2026-11-03-11-06
+('', '', '', '')
+
+<========= Running End ==========>
+/Library/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/hw25a007/Desktop/制作/programing4/noticeTest.py': [Errno 2] No such file or directory
+/Library/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/hw25a007/Desktop/制作/programing4/noticeTest.py': [Errno 2] No such file or directory
+/Library/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/hw25a007/Desktop/制作/programing4/noticeTest.py': [Errno 2] No such file or directory
+
+<======= Running : 2026/11/03 11:10 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-10
+2026-11-10-15-15
+2026-11-03-11-10
+2026-11-07-16-03
+2026-11-03-11-10
+2026-11-02-16-08
+2026-11-03-11-10
+2026-11-02-16-38
+2026-11-03-11-10
+2026-11-02-16-39
+2026-11-03-11-10
+2026-11-02-16-44
+2026-11-03-11-10
+2026-11-02-16-46
+2026-11-03-11-10
+2026-11-02-16-47
+2026-11-03-11-10
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:11 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-11
+2026-11-10-15-15
+2026-11-03-11-11
+2026-11-07-16-03
+2026-11-03-11-11
+2026-11-02-16-08
+2026-11-03-11-11
+2026-11-02-16-38
+2026-11-03-11-11
+2026-11-02-16-39
+2026-11-03-11-11
+2026-11-02-16-44
+2026-11-03-11-11
+2026-11-02-16-46
+2026-11-03-11-11
+2026-11-02-16-47
+2026-11-03-11-11
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:12 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-12
+2026-11-10-15-15
+2026-11-03-11-12
+2026-11-07-16-03
+2026-11-03-11-12
+2026-11-02-16-08
+2026-11-03-11-12
+2026-11-02-16-38
+2026-11-03-11-12
+2026-11-02-16-39
+2026-11-03-11-12
+2026-11-02-16-44
+2026-11-03-11-12
+2026-11-02-16-46
+2026-11-03-11-12
+2026-11-02-16-47
+2026-11-03-11-12
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:13 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(137, 'てすと', 3, datetime.datetime(2026, 11, 7, 16, 3), datetime.datetime(2026, 11, 2, 16, 3, 27))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(218, 'aa', 2, datetime.datetime(2026, 11, 2, 16, 39), datetime.datetime(2026, 11, 2, 16, 38, 29))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(228, 'あああ', 2, datetime.datetime(2026, 11, 2, 16, 47), datetime.datetime(2026, 11, 2, 16, 46, 39))
+end
+2026-11-04-15-15
+2026-11-03-11-13
+2026-11-10-15-15
+2026-11-03-11-13
+2026-11-07-16-03
+2026-11-03-11-13
+2026-11-02-16-08
+2026-11-03-11-13
+2026-11-02-16-38
+2026-11-03-11-13
+2026-11-02-16-39
+2026-11-03-11-13
+2026-11-02-16-44
+2026-11-03-11-13
+2026-11-02-16-46
+2026-11-03-11-13
+2026-11-02-16-47
+2026-11-03-11-13
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:14 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+end
+2026-11-04-15-15
+2026-11-03-11-14
+2026-11-10-15-15
+2026-11-03-11-14
+2026-11-02-16-08
+2026-11-03-11-14
+2026-11-02-16-38
+2026-11-03-11-14
+2026-11-02-16-44
+2026-11-03-11-14
+2026-11-02-16-46
+2026-11-03-11-14
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:15 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+end
+2026-11-04-15-15
+2026-11-03-11-15
+2026-11-10-15-15
+2026-11-03-11-15
+2026-11-02-16-08
+2026-11-03-11-15
+2026-11-02-16-38
+2026-11-03-11-15
+2026-11-02-16-44
+2026-11-03-11-15
+2026-11-02-16-46
+2026-11-03-11-15
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:16 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+(229, 'aaaaa', 2, datetime.datetime(2026, 11, 3, 11, 16), datetime.datetime(2026, 11, 3, 11, 15, 38))
+end
+2026-11-04-15-15
+2026-11-03-11-16
+2026-11-10-15-15
+2026-11-03-11-16
+2026-11-02-16-08
+2026-11-03-11-16
+2026-11-02-16-38
+2026-11-03-11-16
+2026-11-02-16-44
+2026-11-03-11-16
+2026-11-02-16-46
+2026-11-03-11-16
+2026-11-03-11-16
+2026-11-03-11-16
+('aaaaa', 2, datetime.datetime(2026, 11, 3, 11, 16), 'Sosumi')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:17 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+end
+2026-11-04-15-15
+2026-11-03-11-17
+2026-11-10-15-15
+2026-11-03-11-17
+2026-11-02-16-08
+2026-11-03-11-17
+2026-11-02-16-38
+2026-11-03-11-17
+2026-11-02-16-44
+2026-11-03-11-17
+2026-11-02-16-46
+2026-11-03-11-17
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:18 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+end
+2026-11-04-15-15
+2026-11-03-11-18
+2026-11-10-15-15
+2026-11-03-11-18
+2026-11-02-16-08
+2026-11-03-11-18
+2026-11-02-16-38
+2026-11-03-11-18
+2026-11-02-16-44
+2026-11-03-11-18
+2026-11-02-16-46
+2026-11-03-11-18
+('', '', '', '')
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:19 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+end
+2026-11-04-15-15
+2026-11-03-11-19
+2026-11-10-15-15
+2026-11-03-11-19
+2026-11-02-16-08
+2026-11-03-11-19
+2026-11-02-16-38
+2026-11-03-11-19
+2026-11-02-16-44
+2026-11-03-11-19
+2026-11-02-16-46
+2026-11-03-11-19
+('', '', '', '')
+選択されたボタン: OK
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:20 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+end
+2026-11-04-15-15
+2026-11-03-11-20
+2026-11-10-15-15
+2026-11-03-11-20
+2026-11-02-16-08
+2026-11-03-11-20
+2026-11-02-16-38
+2026-11-03-11-20
+2026-11-02-16-44
+2026-11-03-11-20
+2026-11-02-16-46
+2026-11-03-11-20
+('', '', '', '')
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: NO
+選択されたボタン: OK
+
+<========= Running End ==========>
+
+<======= Running : 2026/11/03 11:21 =========>
+(135, 'ウェイ系', 2, datetime.datetime(2026, 11, 4, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 17))
+(136, 'サバ鯖系', 2, datetime.datetime(2026, 11, 10, 15, 15), datetime.datetime(2026, 11, 2, 15, 15, 39))
+(139, 'セロガキ', 1, datetime.datetime(2026, 11, 2, 16, 8), datetime.datetime(2026, 11, 2, 16, 7, 22))
+(216, '解放', 2, datetime.datetime(2026, 11, 2, 16, 38), datetime.datetime(2026, 11, 2, 16, 37, 23))
+(225, 'カンジャンケジャン', 2, datetime.datetime(2026, 11, 2, 16, 44), datetime.datetime(2026, 11, 2, 16, 43, 9))
+(227, 'チンアナゴ', 2, datetime.datetime(2026, 11, 2, 16, 46), datetime.datetime(2026, 11, 2, 16, 45, 9))
+end
+2026-11-04-15-15
+2026-11-03-11-21
+2026-11-10-15-15
+2026-11-03-11-21
+2026-11-02-16-08
+2026-11-03-11-21
+2026-11-02-16-38
+2026-11-03-11-21
+2026-11-02-16-44
+2026-11-03-11-21
+2026-11-02-16-46
+2026-11-03-11-21
+('', '', '', '')
+選択されたボタン: OK
+
+<========= Running End ==========>

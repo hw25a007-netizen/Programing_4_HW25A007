@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<!--タスク管理サイト-->
+
+<head>
+    <meta charset="UTF-8">
+    <title>タスク管理</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>タスク登録・参照</h2>
+
+        <!-- 入力フォーム -->
+        <form id="taskForm">
+            <div class="form-group">
+                <label for="taskName">タスク名</label>
+                <input type="text" id="taskName" required>
+            </div>
+            <div class="form-group">
+                <label for="priority">優先度</label>
+                <select id="priority">
+                    <option value="高">高</option>
+                    <option value="中" selected>中</option>
+                    <option value="低">低</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="remindDate">リマインド日時</label>
+                <input type="datetime-local" id="remindDate">
+            </div>
+            <button type="submit">登録</button>
+        </form>
+
+        <!-- <button onclick="document.getElementById('delete-dialog').showModal()">ポップアップを開く</button> -->
+        <button onclick="document.getElementById('delete-dialog').showModal()">テストポップ</button>
+
+        <dialog id="delete-dialog" class="delete-dialog">
+            <form method="dialog">
+                <div id="check-text">
+                    <!-- タスク名動的入力 -->
+                    <p> aa</p>
+                </div>
+                <buttons>
+                    <button value="cancel">削除しない</button>
+                    <button value="submit" class="delete-submit">削除する</button>
+                </buttons>
+            </form>
+        </dialog>
+
+        <!-- 参照（一覧）表示エリア -->
+        <h3>現在のタスク一覧 </h3>
+        <ul id="taskList"></ul>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+
+</html>
