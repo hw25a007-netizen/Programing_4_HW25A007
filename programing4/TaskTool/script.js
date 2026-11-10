@@ -2,6 +2,10 @@
 
 const API_URL = 'http://localhost:5000/api/tasks';
 const dialog = document.getElementById('delete-dialog');
+const taskList = document.getElementById('taskList');
+
+let delete_id = -1;
+
 // ─── 1. 参照：Python経由でMySQLからタスク一覧を取得して画面に表示 ───
 // 参照：Python経由でMySQLからタスク一覧を取得して画面に表示
 async function loadTasks() {
@@ -9,7 +13,6 @@ async function loadTasks() {
         const response = await fetch(API_URL);
         const tasks = await response.json();
 
-        const taskList = document.getElementById('taskList');
         taskList.innerHTML = ''; // 画面を一度リセット
 
         if (tasks && Array.isArray(tasks)) {
@@ -21,7 +24,7 @@ async function loadTasks() {
             <strong>${task.task_name}</strong> [優先度: ${task.priority}]<br>
             <small>リマインド: ${task.remind_date}</small>
         </div>
-        <button onclick="delete_check_dialog()" id='${task.id}' class='delete-button'>削除</button>
+        <button onclick="delete_check_dialog('${task.task_name}',${task.id})" class='delete-button'>削除</button>
         `;
                 taskList.appendChild(li);
             });
@@ -65,14 +68,19 @@ document.getElementById('taskForm').addEventListener('submit', async function (e
 window.addEventListener('DOMContentLoaded', loadTasks);
 
 //削除確認ダイアログ
-function delete_check_dialog() {
+function delete_check_dialog(name, id) {
+    //削除対象のidを保持
+    delete_id = id;
+
     //ダイアログのテキストブロック取得
     text = document.getElementById('check-text');
 
     //テキストブロックへタスク名を配置
-    text.removeChild(text.firstElementChild);
+    if (text.children[0]) {
+        text.removeChild(text.firstElementChild);
+    }
     check_text = document.createElement('p');
-    check_text.innerHTML = `aa`;
+    check_text.innerHTML = `${name} を削除しますか？`;
     text.appendChild(check_text);
 
     //ダイアログ発火
@@ -80,43 +88,40 @@ function delete_check_dialog() {
 }
 
 //削除確認の結果取得
-dialog.addEventListener('close', () => {
+dialog.addEventListener('close', (e) => {
     result = dialog.returnValue;
     if (result) {
         if (result === "submit") {
-
+            taskDelete();
         } else if (result === "cancel") {
 
         }
+        e.preventDefault();
     }
 })
 
 //タスク削除
-async function taskDelete(event) {
-    event.preventDefault();
-
+async function taskDelete() {
     const taskData = {
-        task_id: event.target.id
+        task_id: delete_id
     };
 
-    alert(taskData, ' を削除します');
+    try {
+        const response = await fetch(API_URL, {
+            method: 'DELETE',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(taskData)
+        });
+        data = await response.json();
 
-    // try {
-    //     const response = await fetch(API_URL, {
-    //         method: 'DELETE',
-    //         headers: { 'Content-Type': 'application/json' },
-    //         body: JSON.stringify(taskData)
-    //     });
+        if (response.ok) {
+            loadTasks();
+            alert(`${data.name} を削除しました`);
+        } else {
+            alert('削除に失敗しました。');
+        }
+    } catch (error) {
+        console.error('通信エラー:', error);
+    }
 
-    //     if (response.ok) {
-    //         document.getElementById('taskForm').reset();
-    //         document.getElementById('priority').value = "中";
-    //         loadTasks(); // 登録が成功したら、一覧を最新の状態に更新する
-    //         alert(`${response.name}削除しました`);
-    //     } else {
-    //         alert('削除に失敗しました。');
-    //     }
-    // } catch (error) {
-    //     console.error('通信エラー:', error);
-    // }
 };

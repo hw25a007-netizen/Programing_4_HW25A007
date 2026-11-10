@@ -90,6 +90,7 @@ def get_tasks_api():
     # 綺麗に整形したデータをJSONとしてHTMLに返却
     return jsonify(tasks_list), 200
 
+
 @app.route('/api/tasks', methods=['DELETE'])
 def delete_task_api():
     try:
@@ -98,16 +99,17 @@ def delete_task_api():
         # HTML（JavaScript）から届いたデータ
         task_id = data.get('task_id')
 
-        print(f"--- [デバッグ] HTMLから届いた値: {data} ---")
+        print(f"--- [デバッグ] HTMLから届いた値: {task_id} ---")
 
         # ★ あなたの既存の「登録用関数」を実行
         # ※もし関数名や引数の順番が違う場合は、お持ちの関数に合わせて書き換えてください！
         task_name = sqlAction.mysql_DeleteTask(task_id)
+        print("task_name : ",task_name)
         
         return jsonify({'status': 'success','name':task_name}), 201
 
     except Exception as e:
-        print("====== [重要] POST（登録）処理でエラーが発生しました ======")
+        print("====== [重要] DELETE 処理でエラーが発生しました ======")
         traceback.print_exc()
         print("========================================================")
         return jsonify({"error": str(e)}), 500

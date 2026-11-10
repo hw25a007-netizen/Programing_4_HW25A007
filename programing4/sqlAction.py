@@ -28,26 +28,6 @@ def mysql_ShowTask():
     #データを返却
     return results
 
-#タスク名のみ参照
-def mysql_ShowTaskName(id):
-    # 1. MySQLサーバーへ接続
-        conn = mysql.connector.connect(
-            host="localhost",
-            user="root",
-            database="Task_ScheduleData",
-        )
-        cursor = conn.cursor()
-    
-        # 4. データ取得 (SELECT)
-        cursor.execute("SELECT task_name FROM Tasks WHERE task_id = id")
-        results = cursor.fetchall()
-    
-        # 7. 接続を閉じる
-        cursor.close()
-        conn.close()
-    
-        #データを返却
-        return results
 
 #タスク追加
 def mysql_AddTask(name,priority,remind):
@@ -67,7 +47,7 @@ def mysql_AddTask(name,priority,remind):
     conn.close()
 
 #タスク削除
-def mysql_DeleteTask(id):
+def mysql_DeleteTask(task_id):
     # 1. MySQLサーバーへ接続
     conn = mysql.connector.connect(
         host="localhost",
@@ -76,15 +56,15 @@ def mysql_DeleteTask(id):
     )
     cursor = conn.cursor()
 
-    task_name = cursor.execute(f"SELECT task_name FROM Tasks WHERE task_id={id}")
-    cursor.execute(f"DELETE FROM Tasks WHERE task_id={id}")
+    cursor.execute("SELECT task_name FROM Tasks WHERE task_id=%d" % (task_id))
+    task_name = cursor.fetchall()
+    cursor.execute("DELETE FROM Tasks WHERE task_id=%d" % (task_id))
     conn.commit()
 
     # 7. 接続を閉じる
     cursor.close()
     conn.close()
 
-    print (f"taskname : {task_name}")
     return task_name
 
 #タスクのリマインドを参照・比較
