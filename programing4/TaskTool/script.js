@@ -4,11 +4,26 @@ const API_URL = 'http://localhost:5000/api/tasks';
 const dialog = document.getElementById('delete-dialog');
 const taskList = document.getElementById('taskList');
 
+//　並べ替えタイプ
+const OrderToggle = Object.freeze({
+    ASC: 0,
+    Desc: 1
+})
+const OrderMode = Object.freeze({
+    REGISTED: 0,
+    PRIORITY: 1,
+    REMIND: 2
+})
+
 let delete_id = -1;
+
+
+// ページを開いたときに、自動でMySQLのデータを読み込む
+window.addEventListener('DOMContentLoaded', loadTasks);
 
 // ─── 1. 参照：Python経由でMySQLからタスク一覧を取得して画面に表示 ───
 // 参照：Python経由でMySQLからタスク一覧を取得して画面に表示
-async function loadTasks() {
+async function loadTasks(OrderMode = OrderToggle.ASC, OrderToggle = OrderMode.REGISTED) {
     try {
         const response = await fetch(API_URL);
         const tasks = await response.json();
@@ -63,9 +78,6 @@ document.getElementById('taskForm').addEventListener('submit', async function (e
         console.error('通信エラー:', error);
     }
 });
-
-// ページを開いたときに、自動でMySQLのデータを読み込む
-window.addEventListener('DOMContentLoaded', loadTasks);
 
 //削除確認ダイアログ
 function delete_check_dialog(name, id) {
