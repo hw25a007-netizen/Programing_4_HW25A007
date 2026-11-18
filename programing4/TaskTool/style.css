@@ -85,6 +85,25 @@ li {
     margin-right: auto;
 }
 
+.sort-buttons {
+    display: flex;
+    margin-left: auto;
+}
+
+.sort-buttons button {
+    background-color: gray;
+    margin-right: 8px;
+    margin-left: 8px;
+}
+
+.sort-buttons button.asc {
+    background-color: #007bff;
+}
+
+.sort-buttons button.desc {
+    background-color: orange;
+}
+
 caption {
     font-size: large;
     font-weight: bold;

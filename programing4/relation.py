@@ -32,11 +32,11 @@ def add_task_api():
 
         match(priority):
             case "高":
-                priority = 3
+                priority = 1
             case "中":
                 priority = 2
             case "低":
-                priority = 1
+                priority = 3
 
         # ★ あなたの既存の「登録用関数」を実行
         # ※もし関数名や引数の順番が違う場合は、お持ちの関数に合わせて書き換えてください！
@@ -62,28 +62,19 @@ def get_tasks_api():
     # データの形に合わせて、タプルを辞書型に綺麗に詰め替える
     for row in raw_tasks:
         # row[0]: id, row[1]: task_name, row[2]: priority, row[3]: remind_date, row[4]: created_at
-        
-        # 優先度の数値（3など）を文字に変換したい場合はここで調整できます
-        priority_val = row[2]
-        if priority_val == 3:
-            priority_name = "高"
-        elif priority_val == 2:
-            priority_name = "中"
-        else:
-            priority_name = "低"
 
         # リマインド日時の datetime オブジェクトを文字列に変換
-        remind_str = "なし"
         if isinstance(row[3], datetime.datetime):
-            remind_str = row[3].strftime('%Y-%m-%d %H:%M')
+            remind_str = row[3].strftime('%Y%m%d%H%M')
         elif row[3]:
             remind_str = str(row[3])
+        int(remind_str)
 
         task_dict = {
             "id": row[0],
             "task_name": row[1],
-            "priority": priority_name, # 文字列にした優先度
-            "remind_date": remind_str  # 文字列にした日時
+            "priority": row[2],
+            "remind_date": remind_str #一つの数字にまとめたもの
         }
         tasks_list.append(task_dict)
         
