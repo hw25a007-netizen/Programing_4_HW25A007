@@ -6,15 +6,16 @@ import sqlAction
 
 #Macへ通知を飛ばす
 
-#デフォルト通知
-def play(title, message, subtitle="", sound="Default"):
-    # AppleScriptのコードを組み立てる
-    script = f'display notification "{message}" with title "{title}"'
-    if subtitle:
-        script += f' subtitle "{subtitle}"'
-    if sound:
-        script += f' sound name "{sound}"'
+def _esc(s):
+    """AppleScript文字列リテラル用にエスケープ"""
+    return str(s).replace("\\", "\\\\").replace('"', '\\"')
 
+def play(title, message, subtitle="", sound="Default"):
+    script = f'display notification "{_esc(message)}" with title "{_esc(title)}"'
+    if subtitle:
+        script += f' subtitle "{_esc(subtitle)}"'
+    if sound:
+        script += f' sound name "{_esc(sound)}"'
     subprocess.run(["osascript", "-e", script])
 
 #ポップアップ通知

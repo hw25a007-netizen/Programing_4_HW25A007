@@ -62,21 +62,14 @@ def get_tasks_api():
     # データの形に合わせて、タプルを辞書型に綺麗に詰め替える
     for row in raw_tasks:
         # row[0]: id, row[1]: task_name, row[2]: priority, row[3]: remind_date, row[4]: created_at
+        remind_str = row[3].strftime('%Y%m%d%H%M') if row[3] else None
 
-        # リマインド日時の datetime オブジェクトを文字列に変換
-        if isinstance(row[3], datetime.datetime):
-            remind_str = row[3].strftime('%Y%m%d%H%M')
-        elif row[3]:
-            remind_str = str(row[3])
-        int(remind_str)
-
-        task_dict = {
+        tasks_list.append({
             "id": row[0],
             "task_name": row[1],
             "priority": row[2],
-            "remind_date": remind_str #一つの数字にまとめたもの
-        }
-        tasks_list.append(task_dict)
+            "remind_date": remind_str,   # 未設定なら null
+        })
         
     # 綺麗に整形したデータをJSONとしてHTMLに返却
     return jsonify(tasks_list), 200

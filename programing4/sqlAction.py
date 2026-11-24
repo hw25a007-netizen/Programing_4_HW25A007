@@ -30,8 +30,7 @@ def mysql_ShowTask():
 
 
 #タスク追加
-def mysql_AddTask(name,priority,remind):
-    # 1. MySQLサーバーへ接続
+def mysql_AddTask(name, priority, remind):
     conn = mysql.connector.connect(
         host="localhost",
         user="root",
@@ -39,16 +38,19 @@ def mysql_AddTask(name,priority,remind):
     )
     cursor = conn.cursor()
 
-    cursor.execute("INSERT INTO Tasks VALUES(NULL,'%s',%d,'%s',DEFAULT)" % (name,priority,remind))
+    # remind が None なら NULL として入る（プレースホルダのメリット）
+    cursor.execute(
+        "INSERT INTO Tasks VALUES(NULL, %s, %s, %s, DEFAULT)",
+        (name, priority, remind)
+    )
     conn.commit()
 
-    # 7. 接続を閉じる
     cursor.close()
     conn.close()
 
+
 #タスク削除
 def mysql_DeleteTask(task_id):
-    # 1. MySQLサーバーへ接続
     conn = mysql.connector.connect(
         host="localhost",
         user="root",
@@ -56,12 +58,12 @@ def mysql_DeleteTask(task_id):
     )
     cursor = conn.cursor()
 
-    cursor.execute("SELECT task_name FROM Tasks WHERE task_id=%d" % (task_id))
-    task_name = cursor.fetchall()
-    cursor.execute("DELETE FROM Tasks WHERE task_id=%d" % (task_id))
+    cursor.execute("SELECT task_name FROM Tasks WHERE task_id = %s", (task_id,))
+    row = cursor.fetchone()
+    task_name = row[0] if row else ""   # タプルのリストではなく文字列で返す
+    cursor.execute("DELETE FROM Tasks WHERE task_id = %s", (task_id,))
     conn.commit()
 
-    # 7. 接続を閉じる
     cursor.close()
     conn.close()
 
@@ -69,7 +71,6 @@ def mysql_DeleteTask(task_id):
 
 #タスクのリマインドを参照・比較
 def mysql_RemindCheck():
-    # 1. MySQLサーバーへ接続
     conn = mysql.connector.connect(
         host="localhost",
         user="root",
@@ -77,34 +78,20 @@ def mysql_RemindCheck():
     )
     cursor = conn.cursor()
 
-    #リマインド抽出参照
-    #比較用型変換
-    current = time.localtime(time.time())
-    strTime = ("%d-%s-%s-%s-%s" % (
-        current.tm_year,
-        format(current.tm_mon,"02d"),
-        format(current.tm_mday,"02d"),
-        format(current.tm_hour,"02d"),
-        format(current.tm_min,"02d")
-    ))
+    # 現在の「分」の範囲 [start, end) を作る
+    start = datetime.datetime.now().replace(second=0, microsecond=0)
+    end = start + datetime.timedelta(minutes=1)
 
-    query = "","","",""
-    # cursor.execute("insert into Tasks values(NULL,'通知テスト',2,'%s',DEFAULT)" % strTime)
-    cursor.execute("SELECT * FROM Tasks")
-    results = cursor.fetchall()
-    for row in results:
-        print(row[3].strftime('%Y-%m-%d-%H-%M'))
-        print(strTime)
-        #リマインド発火
-        if(strTime == row[3].strftime('%Y-%m-%d-%H-%M')):
-            query = row[1],row[2],row[3],"Sosumi"
-            
-    # 7. 接続を閉じる
+    cursor.execute(
+        "SELECT task_name, priority, remind_date FROM Tasks "
+        "WHERE remind_date IS NOT NULL AND remind_date >= %s AND remind_date < %s",
+        (start, end)
+    )
+    results = cursor.fetchall()   # [(name, priority, remind_date), ...] 該当なしなら []
+
     cursor.close()
     conn.close()
-
-    #クエリ作成
-    return query
+    return results
         
 
 #タスクリセット(デバッグ用)

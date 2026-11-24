@@ -3,6 +3,7 @@
 const API_URL = 'http://localhost:5000/api/tasks';
 const dialog = document.getElementById('delete-dialog');
 const taskList = document.getElementById('taskList');
+const PRIORITY_LABEL = { 1: "高", 2: "中", 3: "低" };
 
 let delete_id = -1;
 let tasks_json;
@@ -28,43 +29,48 @@ async function loadTasks() {
     }
 }
 
-//タスク表示
+function formatRemind(v) {
+    if (v === null) return 'なし';
+    const s = String(v);
+    return `${s.slice(0, 4)}/${s.slice(4, 6)}/${s.slice(6, 8)} ${s.slice(8, 10)}:${s.slice(10, 12)}`;
+}
+
 function showTask() {
-    taskList.innerHTML = ''; // 画面を一度リセット
-    if (Array.isArray(tasks_json)) {
-        tasks_json.forEach(task => {
-            const li = document.createElement('li');
-            // データを表示用に加工
-            priority = ""
-            switch (task.priority) {
-                case 1:
-                    priority = "高";
-                    break;
-                case 2:
-                    priority = "中";
-                    break;
-                case 3:
-                    priority = "低";
-                    break;
+    taskList.innerHTML = ''; // 固定の空文字なので安全
+    if (!Array.isArray(tasks_json)) return;
 
-                default:
-                    console.error(`未定の優先度データ ${task.priority}`);
-            }
+    tasks_json.forEach(task => {
+        const priority = PRIORITY_LABEL[task.priority];
+        if (!priority) console.error(`未定の優先度データ ${task.priority}`);
 
-            splitDate = String(task.remind_date).match(/.{2}/g);
-            remind = `${splitDate[0]}${splitDate[1]}/${splitDate[2]}/${splitDate[3]}  ${splitDate[4]}:${splitDate[5]}`
+        const s = String(task.remind_date).match(/.{2}/g);
+        const remind = `${s[0]}${s[1]}/${s[2]}/${s[3]}  ${s[4]}:${s[5]}`;
 
-            // Python側で設定したキー名（task_name, priority, remind_date）で表示
-            li.innerHTML = `
-        <div class='text-data'>
-            <strong>${task.task_name}</strong> [優先度: ${priority}]<br>
-            <small>リマインド: ${remind}</small>
-        </div>
-        <button onclick="delete_check_dialog('${task.task_name}',${task.id})" class='delete-button'>削除</button>
-        `;
-            taskList.appendChild(li);
+        const li = document.createElement('li');
+
+        const info = document.createElement('div');
+        info.className = 'text-data';
+
+        const strong = document.createElement('strong');
+        strong.textContent = task.task_name;
+
+        const prio = document.createTextNode(` [優先度: ${priority ?? '不明'}]`);
+
+        const small = document.createElement('small');
+        small.textContent = `リマインド: ${formatRemind(task.remind_date)}`;
+
+        info.append(strong, prio, document.createElement('br'), small);
+
+        const btn = document.createElement('button');
+        btn.className = 'delete-button';
+        btn.textContent = '削除';
+        btn.addEventListener('click', () => {         // ← onclick文字列をやめる
+            delete_check_dialog(task.task_name, task.id);
         });
-    }
+
+        li.append(info, btn);
+        taskList.appendChild(li);
+    });
 }
 
 //タスクデータ並び替え
@@ -93,7 +99,11 @@ document.getElementById('sort').addEventListener('click', (e) => {
             case 0:
                 return (sort_mode.asc > 0) ? a.id - b.id : b.id - a.id;
             case 1:
-                return (sort_mode.asc > 0) ? a.remind_date - b.remind_date : b.remind_date - a.remind_date;
+                const na = a.remind_date === null, nb = b.remind_date === null;
+                if (na || nb) return na - nb;   // 未設定は常に末尾
+                return (sort_mode.asc > 0)
+                    ? a.remind_date - b.remind_date
+                    : b.remind_date - a.remind_date;
             case 2:
                 return (sort_mode.asc > 0) ? a.priority - b.priority : b.priority - a.priority;
 
@@ -144,21 +154,15 @@ document.getElementById('taskForm').addEventListener('submit', async function (e
 
 //削除確認ダイアログ
 function delete_check_dialog(name, id) {
-    //削除対象のidを保持
     delete_id = id;
 
-    //ダイアログのテキストブロック取得
-    text = document.getElementById('check-text');
+    const text = document.getElementById('check-text');
+    text.replaceChildren();                           // 既存の子要素をまとめて削除
 
-    //テキストブロックへタスク名を配置
-    if (text.children[0]) {
-        text.removeChild(text.firstElementChild);
-    }
-    check_text = document.createElement('p');
-    check_text.innerHTML = `${name} を削除しますか？`;
-    text.appendChild(check_text);
+    const p = document.createElement('p');
+    p.textContent = `${name} を削除しますか？`;        // innerHTML → textContent
+    text.appendChild(p);
 
-    //ダイアログ発火
     dialog.showModal();
 }
 
