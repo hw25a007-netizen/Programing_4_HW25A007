@@ -25,4 +25,5 @@ for name, priority, remind in sqlAction.mysql_RemindCheck():
     noticePlay.popup(name, label, remind)
 
 print("\n<========= Running End ==========>")
+noticePlay.show_always_on_top('/Users/hw25a007/Pictures/鳥.png',(1600,1600))
 
