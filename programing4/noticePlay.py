@@ -61,7 +61,6 @@ def show_always_on_top(image_path, max_size=(800, 800)):
 
     # 1. 常に最前面に固定する
     root.attributes("-topmost", True)
-    root.attributes("-fullscreen", True)
 
     # 2. 画像を読み込み、大きすぎる場合は画面に収まるようリサイズ
     img = Image.open(image_path)
@@ -74,7 +73,7 @@ def show_always_on_top(image_path, max_size=(800, 800)):
 
     # 4. Escキー または ウィンドウクリックで閉じられるようにする（任意）
     root.bind("<Escape>", lambda e: root.destroy())
-    label.bind("<Button-1>", lambda e: root.destroy())
+    # label.bind("<Button-1>", lambda e: root.destroy())
 
     # 起動時にフォーカスを強制的に奪う
     root.lift()
