@@ -22,8 +22,18 @@ sqlAction.mysql_ShowTask()   # デバッグ表示が不要なら削除可
 for name, priority, remind in sqlAction.mysql_RemindCheck():
     label = PRIORITY_LABEL.get(priority, "不明")
     noticePlay.play(name, f"優先度: {label}", "リマインド", "Sosumi")
-    noticePlay.popup(name, label, remind)
+    
+    # 指差し画像＋タスクウィンドウを同時出力（text_x, text_y で指先に合わせる）
+    noticePlay.remind_with_pointer(
+        image_path="/Users/hw25a007/Pictures/eureka!.jpeg",
+        task_name=name,
+        priority_label=label,
+        remind_time=remind,
+        text_x=927,  # 指先のX座標に合わせて数値を変更
+        text_y=215,   # 指先のY座標に合わせて数値を変更
+        adjust_mode=False
+    )
+
 
 print("\n<========= Running End ==========>")
-noticePlay.show_always_on_top('/Users/hw25a007/Pictures/eureka!.jpeg',(1600,1600))
 
