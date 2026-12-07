@@ -94,7 +94,7 @@ document.getElementById('sort').addEventListener('click', (e) => {
     //ソートモードに対応して並び替え
     console.log(`mode : ${sort_mode.mode},asc : ${sort_mode.asc}`)
     tasks_json.sort((a, b) => {
-        console.log(`a : ${a.id},b : ${b.id}`);
+        // console.log(`a : ${a.id},b : ${b.id}`);
         switch (sort_mode.mode) {
             case 0:
                 return (sort_mode.asc > 0) ? a.id - b.id : b.id - a.id;

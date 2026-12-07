@@ -6,7 +6,7 @@ PRIORITY_LABEL = {1: "高", 2: "中", 3: "低"}
 def run_test():
     # 1. SQLから取得できたと仮定したダミーのタスクデータ
     dummy_tasks = [
-        ("プログラミング4の課題提出", 1, datetime.datetime.now().strftime("%Y-%m-%d %H:%M")),
+        ("プログラミング4の課題提出", 3, datetime.datetime.now().strftime("%Y-%m-%d %H:%M")),
     ]
 
     # 2. 指差し画像のパスと、テキストウィンドウの座標（ここを変えて位置調整）
@@ -22,13 +22,11 @@ def run_test():
         # Mac標準のバナー通知＆通知音
         noticePlay.play(name, f"優先度: {label}", "リマインド（テスト）", "Sosumi")
         
-        noticePlay.remind_with_pointer(
-            image_path=image_path,
+        noticePlay.remind_random(
             task_name=name,
             priority_label=label,
             remind_time=remind,
-            text_x=927,
-            text_y=215,
+            pattern_index=None,
             adjust_mode=True  # ← これをTrueにする
         )
 

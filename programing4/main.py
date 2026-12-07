@@ -16,8 +16,7 @@ PRIORITY_LABEL = {1: "高", 2: "中", 3: "低"}
 #毎分発火するメインスクリプト
 print("")
 print(datetime.datetime.now().strftime("<======= Running : %Y/%m/%d %H:%M =========>"))
-
-sqlAction.mysql_ShowTask()   # デバッグ表示が不要なら削除可
+# sqlAction.mysql_ShowTask()   # デバッグ表示が不要なら削除可
 
 for name, priority, remind in sqlAction.mysql_RemindCheck():
     label = PRIORITY_LABEL.get(priority, "不明")

@@ -4,7 +4,8 @@ import time
 import datetime
 import sqlAction
 import tkinter as tk
-from PIL import Image, ImageTk
+from PIL import Image, ImageTk,ImageSequence
+import random
 
 #Macへ通知を飛ばす
 
@@ -120,7 +121,7 @@ def remind_with_pointer(
     text_y=400,
     text_w=450,
     text_h=240,
-    adjust_mode=False  # Trueにすると座標表示＆ターミナル出力が有効になる
+    adjust_mode=False
 ):
     root = tk.Tk()
     root.withdraw()
@@ -128,17 +129,21 @@ def remind_with_pointer(
     screen_w = root.winfo_screenwidth()
     screen_h = root.winfo_screenheight()
 
-    # 現在の座標を保持
     pos = {"x": text_x, "y": text_y, "drag_start_x": 0, "drag_start_y": 0}
+    anim_job = None  # アニメーションタイマー管理用
 
     def close_all(event=None):
+        if anim_job is not None:
+            root.after_cancel(anim_job)
         if adjust_mode:
             print(f"\n【確定座標】 text_x={pos['x']}, text_y={pos['y']}\n")
         root.destroy()
 
-    # --- 1. 画像ウィンドウ（背景・最大化） ---
+    # --- 1. 画像ウィンドウ（静止画・GIF両対応） ---
     img_win = tk.Toplevel(root)
-    img_win.title("Remind Image")
+    #パス加工
+    path_name = image_path.split("/")
+    img_win.title(path_name[len(path_name) - 1])
     img_win.configure(bg="black")
     img_win.attributes("-topmost", True)
     img_win.geometry(f"{screen_w}x{screen_h}+0+0")
@@ -146,17 +151,38 @@ def remind_with_pointer(
     img = Image.open(image_path)
     ratio = min(screen_w / img.width, screen_h / img.height)
     new_size = (int(img.width * ratio), int(img.height * ratio))
-    img = img.resize(new_size, Image.Resampling.LANCZOS)
-    tk_img = ImageTk.PhotoImage(img)
 
-    img_label = tk.Label(img_win, image=tk_img, bg="black", borderwidth=0)
+    # 全フレームを読み込んでリサイズ（静止画なら1フレームだけ入る）
+    frames = []
+    durations = []
+    for frame in ImageSequence.Iterator(img):
+        resized = frame.convert("RGBA").resize(new_size, Image.Resampling.LANCZOS)
+        frames.append(ImageTk.PhotoImage(resized))
+        # フレームごとの表示時間(ミリ秒)を取得（未設定なら100ms）
+        durations.append(frame.info.get("duration", 100) or 100)
+
+    img_label = tk.Label(img_win, image=frames[0], bg="black", borderwidth=0)
     img_label.pack(expand=True)
 
-    # --- 2. タスク内容のテキストウィンドウ ---
+    # 複数フレーム（アニメーションGIF）の場合のみループ再生を開始
+    if len(frames) > 1:
+        def update_frame(idx=0):
+            nonlocal anim_job
+            img_label.config(image=frames[idx])
+            next_idx = (idx + 1) % len(frames)
+            anim_job = root.after(durations[idx], update_frame, next_idx)
+
+        update_frame(0)
+
+        # --- 2. タスク内容のテキストウィンドウ ---
+    # 優先度に応じた色を取得
+    color_cfg = PRIORITY_COLORS.get(priority_label, DEFAULT_COLOR)
+
     txt_win = tk.Toplevel(root)
     txt_win.title("Task Detail")
     txt_win.attributes("-topmost", True)
-    txt_win.configure(bg="#fffbe6", highlightbackground="#ff4d4f", highlightthickness=4)
+    # 枠線の色も優先度に合わせる
+    txt_win.configure(bg="#fffbe6", highlightbackground=color_cfg["border"], highlightthickness=4)
     txt_win.geometry(f"{text_w}x{text_h}+{pos['x']}+{pos['y']}")
 
     display_text = (
@@ -171,26 +197,14 @@ def remind_with_pointer(
         text=display_text,
         font=("Hiragino Sans", 18, "bold"),
         bg="#fffbe6",
-        fg="#222222",
+        fg=color_cfg["fg"],  # ← ここで優先度別の文字色を適用
         justify="left",
         padx=20,
         pady=10
     )
     txt_label.pack(expand=True, fill="both")
 
-    # 調整モード用：現在の座標を表示するラベル
-    coord_label = None
-    if adjust_mode:
-        coord_label = tk.Label(
-            txt_win,
-            text=f"ドラッグまたは矢印キーで移動 | text_x={pos['x']}, text_y={pos['y']}",
-            font=("Hiragino Sans", 12),
-            bg="#ffe58f",
-            fg="#d4380d"
-        )
-        coord_label.pack(fill="x", padx=5, pady=(0, 5))
 
-    # 座標更新処理
     def update_position(new_x, new_y):
         pos["x"] = new_x
         pos["y"] = new_y
@@ -198,7 +212,6 @@ def remind_with_pointer(
         if coord_label:
             coord_label.config(text=f"text_x={pos['x']}, text_y={pos['y']}")
 
-    # マウスドラッグでの移動
     def on_drag_start(event):
         pos["drag_start_x"] = event.x
         pos["drag_start_y"] = event.y
@@ -208,22 +221,12 @@ def remind_with_pointer(
         dy = event.y - pos["drag_start_y"]
         update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
 
-    # 矢印キーでの1px微調整（Shift+矢印で10px移動）
     def on_arrow_key(dx, dy):
         update_position(pos["x"] + dx, pos["y"] + dy)
 
     for widget in (txt_win, txt_label):
         widget.bind("<Button-1>", on_drag_start)
         widget.bind("<B1-Motion>", on_drag_motion)
-
-    txt_win.bind("<Up>", lambda e: on_arrow_key(0, -1))
-    txt_win.bind("<Down>", lambda e: on_arrow_key(0, 1))
-    txt_win.bind("<Left>", lambda e: on_arrow_key(-1, 0))
-    txt_win.bind("<Right>", lambda e: on_arrow_key(1, 0))
-    txt_win.bind("<Shift-Up>", lambda e: on_arrow_key(0, -10))
-    txt_win.bind("<Shift-Down>", lambda e: on_arrow_key(0, 10))
-    txt_win.bind("<Shift-Left>", lambda e: on_arrow_key(-10, 0))
-    txt_win.bind("<Shift-Right>", lambda e: on_arrow_key(10, 0))
 
     close_btn = tk.Button(
         txt_win,
@@ -235,7 +238,6 @@ def remind_with_pointer(
 
     img_win.bind("<Escape>", close_all)
     txt_win.bind("<Escape>", close_all)
-    # 調整モード中は誤クリックで閉じないよう、画像クリック終了を無効化
     if not adjust_mode:
         img_label.bind("<Button-1>", close_all)
 
@@ -249,4 +251,54 @@ def remind_with_pointer(
     root.mainloop()
 
 
+# 画像とテキスト位置のパターン一覧（好きなだけ追加可能）
+REMIND_PATTERNS = [
+    {
+        "image_path": "/Users/hw25a007/Pictures/eureka!.jpeg",
+        "text_x": 930,
+        "text_y": 220,
+        "text_w": 450,
+        "text_h": 240,
+    },
+    {
+        "image_path": "/Users/hw25a007/Pictures/just-do-it-shia-la-beouf.gif",
+        "text_x": 250,
+        "text_y": 325,
+        "text_w": 450,
+        "text_h": 240,
+    },
+    # 3つ目以降も同じ形式で追加できます
+]
 
+# 優先度ごとの文字色・枠線色設定（薄い黄色背景 #fffbe6 で見やすい濃いめの色）
+PRIORITY_COLORS = {
+    "高": {"fg": "#cf1322", "border": "#ff4d4f"},  # 赤系
+    "中": {"fg": "#d46b08", "border": "#fa8c16"},  # オレンジ系
+    "低": {"fg": "#0958d9", "border": "#1890ff"},  # 青系
+}
+DEFAULT_COLOR = {"fg": "#222222", "border": "#8c8c8c"}  # その他（グレー系）
+
+
+def remind_random(
+    task_name,
+    priority_label,
+    remind_time,
+    pattern_index=None,  # Noneならランダム、数字(0, 1...)を指定するとそのパターンを固定表示
+    adjust_mode=False
+):
+    if pattern_index is not None:
+        pattern = REMIND_PATTERNS[pattern_index]
+    else:
+        pattern = random.choice(REMIND_PATTERNS)
+
+    remind_with_pointer(
+        image_path=pattern["image_path"],
+        task_name=task_name,
+        priority_label=priority_label,
+        remind_time=remind_time,
+        text_x=pattern["text_x"],
+        text_y=pattern["text_y"],
+        text_w=pattern.get("text_w", 450),
+        text_h=pattern.get("text_h", 240),
+        adjust_mode=adjust_mode
+    )
