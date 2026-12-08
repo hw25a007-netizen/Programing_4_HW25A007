@@ -57,7 +57,8 @@ li {
 }
 
 li.over {
-    background: #e78181;
+    border-left-color: #ff4d4f;
+    background: #ffe0e0;
 }
 
 .text-data {

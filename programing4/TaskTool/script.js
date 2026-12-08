@@ -16,6 +16,8 @@ let sort_mode = {
 // ページを開いたときに、自動でMySQLのデータを読み込む
 window.addEventListener('DOMContentLoaded', loadTasks);
 
+setInterval(showTask, 60 * 1000);
+
 // タスクデータ取得
 // 参照：Python経由でMySQLからタスク一覧を取得して画面に表示
 async function loadTasks() {
@@ -35,6 +37,20 @@ function formatRemind(v) {
     return `${s.slice(0, 4)}/${s.slice(4, 6)}/${s.slice(6, 8)} ${s.slice(8, 10)}:${s.slice(10, 12)}`;
 }
 
+// リマインド時間が現在時刻を超過しているか
+function isOverdue(v) {
+    if (v === null || v === undefined) return false;   // 未設定は対象外
+    const s = String(v);
+    const remind = new Date(
+        Number(s.slice(0, 4)),       // 年
+        Number(s.slice(4, 6)) - 1,   // 月（0始まり）
+        Number(s.slice(6, 8)),       // 日
+        Number(s.slice(8, 10)),      // 時
+        Number(s.slice(10, 12))      // 分
+    );
+    return remind < new Date();
+}
+
 function showTask() {
     taskList.innerHTML = ''; // 固定の空文字なので安全
     if (!Array.isArray(tasks_json)) return;
@@ -43,10 +59,11 @@ function showTask() {
         const priority = PRIORITY_LABEL[task.priority];
         if (!priority) console.error(`未定の優先度データ ${task.priority}`);
 
-        const s = String(task.remind_date).match(/.{2}/g);
-        const remind = `${s[0]}${s[1]}/${s[2]}/${s[3]}  ${s[4]}:${s[5]}`;
-
         const li = document.createElement('li');
+
+        if (isOverdue(task.remind_date)) {
+            li.classList.add('over');
+        }
 
         const info = document.createElement('div');
         info.className = 'text-data';
