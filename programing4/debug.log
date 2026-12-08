@@ -27723,3 +27723,3596 @@ mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL serve
 <======= Running : 2026/12/07 16:20 =========>
 
 <========= Running End ==========>
+
+<======= Running : 2026/12/07 16:21 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:22 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:23 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:24 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:25 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:26 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:27 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:28 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:29 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:30 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:31 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:32 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:33 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/main.py", line 29, in <module>
+    noticePlay.remind_random(
+TypeError: remind_random() missing 2 required positional arguments: 'task_name' and 'remind_time'
+
+<======= Running : 2026/12/07 16:34 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:35 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/main.py", line 39, in <module>
+    noticePlay.remind_random(
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 300, in remind_random
+    remind_with_pointer(
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 152, in remind_with_pointer
+    img = Image.open(image_path)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/PIL/Image.py", line 3654, in open
+    fp = builtins.open(filename, "rb")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/hw25a007/Pictures/just-do-it-shia-la-beouf.gif'
+
+<======= Running : 2026/12/07 16:36 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:37 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:38 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:39 =========>
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/main.py", line 29, in <module>
+    noticePlay.remind_random(
+TypeError: remind_random() missing 2 required positional arguments: 'task_name' and 'remind_time'
+
+<======= Running : 2026/12/07 16:40 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:41 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:42 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:43 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:44 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:45 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:46 =========>
+
+<========= Running End ==========>
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/tkinter/__init__.py", line 1948, in __call__
+    return self.func(*args)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 227, in on_drag_motion
+    update_position(txt_win.winfo_x() + dx, txt_win.winfo_y() + dy)
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/noticePlay.py", line 217, in update_position
+    if coord_label:
+       ^^^^^^^^^^^
+NameError: name 'coord_label' is not defined
+
+<======= Running : 2026/12/07 16:47 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:48 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:49 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:50 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:51 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:52 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:53 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:54 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:55 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:56 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:57 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:58 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 16:59 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 17:01 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 17:00 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 17:02 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 17:04 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 17:09 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 18:33 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 21:06 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/07 22:07 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 01:11 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 09:09 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 09:43 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 10:10 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:11 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:12 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:27 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:28 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:32 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:33 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:34 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:35 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:36 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:37 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:38 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:39 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:40 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:41 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:42 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:43 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:44 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:45 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:46 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:47 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:48 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:49 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:50 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:51 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:52 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:53 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:54 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:55 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:56 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:57 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:58 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 11:59 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:00 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:01 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:02 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:03 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:04 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:05 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:06 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:07 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:08 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:09 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:10 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:11 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:12 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:13 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:14 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:15 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:16 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:17 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:18 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:19 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:20 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:21 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:22 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:23 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:24 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:25 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:26 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/08 12:27 =========>
+
+<========= Running End ==========>

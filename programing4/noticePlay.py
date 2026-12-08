@@ -121,7 +121,8 @@ def remind_with_pointer(
     text_y=400,
     text_w=450,
     text_h=240,
-    adjust_mode=False
+    adjust_mode=False,
+    custom_text=None
 ):
     root = tk.Tk()
     root.withdraw()
@@ -174,7 +175,7 @@ def remind_with_pointer(
 
         update_frame(0)
 
-        # --- 2. タスク内容のテキストウィンドウ ---
+    # --- 2. タスク内容のテキストウィンドウ ---
     # 優先度に応じた色を取得
     color_cfg = PRIORITY_COLORS.get(priority_label, DEFAULT_COLOR)
 
@@ -185,12 +186,16 @@ def remind_with_pointer(
     txt_win.configure(bg="#fffbe6", highlightbackground=color_cfg["border"], highlightthickness=4)
     txt_win.geometry(f"{text_w}x{text_h}+{pos['x']}+{pos['y']}")
 
-    display_text = (
-        f"【リマインド通知】\n\n"
-        f"タスク：{task_name}\n"
-        f"優先度：{priority_label}\n"
-        f"時間　：{remind_time}"
-    )
+    # custom_text があればそれを表示、なければ通常のタスク通知を表示
+    if custom_text:
+        display_text = custom_text
+    else:
+        display_text = (
+            f"【リマインド通知】\n\n"
+            f"タスク：{task_name}\n"
+            f"優先度：{priority_label}\n"
+            f"時間　：{remind_time}"
+        )
 
     txt_label = tk.Label(
         txt_win,
@@ -261,9 +266,16 @@ REMIND_PATTERNS = [
         "text_h": 240,
     },
     {
-        "image_path": "/Users/hw25a007/Pictures/just-do-it-shia-la-beouf.gif",
+        "image_path": "/Users/hw25a007/Pictures/Just_Do_it.gif",
         "text_x": 250,
         "text_y": 325,
+        "text_w": 450,
+        "text_h": 240,
+    },
+    {
+        "image_path": "/Users/hw25a007/Pictures/anger_this.jpeg",
+        "text_x": 1017,
+        "text_y": 105,
         "text_w": 450,
         "text_h": 240,
     },
@@ -280,11 +292,12 @@ DEFAULT_COLOR = {"fg": "#222222", "border": "#8c8c8c"}  # その他（グレー�
 
 
 def remind_random(
-    task_name,
-    priority_label,
-    remind_time,
+    task_name=None,
+    priority_label=None,
+    remind_time=None,
     pattern_index=None,  # Noneならランダム、数字(0, 1...)を指定するとそのパターンを固定表示
-    adjust_mode=False
+    adjust_mode=False,
+    custom_text=None
 ):
     if pattern_index is not None:
         pattern = REMIND_PATTERNS[pattern_index]
@@ -300,5 +313,6 @@ def remind_random(
         text_y=pattern["text_y"],
         text_w=pattern.get("text_w", 450),
         text_h=pattern.get("text_h", 240),
-        adjust_mode=adjust_mode
+        adjust_mode=adjust_mode,
+        custom_text=custom_text
     )
