@@ -84,8 +84,14 @@ function showTask() {
         btn.addEventListener('click', () => {         // ← onclick文字列をやめる
             delete_check_dialog(task.task_name, task.id);
         });
+        const sub = document.createElement('button');
+        sub.className = 'submit';
+        sub.textContent = '完了';
+        sub.addEventListener('click', () => {         // ← onclick文字列をやめる
+            delete_check_dialog(task.task_name, task.id);
+        });
 
-        li.append(info, btn);
+        li.append(info, sub, btn);
         taskList.appendChild(li);
     });
 }

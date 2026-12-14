@@ -66,8 +66,15 @@ li.over {
 }
 
 .delete-button {
-    margin-left: auto;
+    height: auto;
+    margin-left: 5px;
     background: #ff7777;
+}
+
+.submit {
+    height: auto;
+    margin-left: 5px;
+    background: #007bff
 }
 
 .delete-dialog {
