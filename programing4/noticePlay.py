@@ -103,7 +103,7 @@ def show_multiple_windows(image_paths):
 
         # Escキーやクリックでそのウィンドウを閉じる
         win.bind("<Escape>", lambda e, w=win: close_window(w))
-        label.bind("<Button-1>", lambda e, w=win: close_window(w))
+        # label.bind("<Button-1>", lambda e, w=win: close_window(w))
         # 右上の「×」ボタンで閉じたときの処理
         win.protocol("WM_DELETE_WINDOW", lambda w=win: close_window(w))
 
@@ -229,22 +229,27 @@ def remind_with_pointer(
     def on_arrow_key(dx, dy):
         update_position(pos["x"] + dx, pos["y"] + dy)
 
-    for widget in (txt_win, txt_label):
-        widget.bind("<Button-1>", on_drag_start)
-        widget.bind("<B1-Motion>", on_drag_motion)
+    # txt_label.bind("<Button-1>", on_drag_start)
+    # txt_label.bind("<B1-Motion>", on_drag_motion)
+
+    def jump_to_link():
+        url = "file:///Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/TaskTool/TaskTool.html"
+        subprocess.Popen(["open", url])
+        close_all()
 
     close_btn = tk.Button(
         txt_win,
-        text="確認して閉じる (Esc)",
+        text="タスク管理サイトへ",
         font=("Hiragino Sans", 13, "bold"),
-        command=close_all
+        command=jump_to_link,
     )
+    # close_btn.bind("<Button-1>", lambda e:jump_to_link("file:///Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/TaskTool/TaskTool.html"))
     close_btn.pack(pady=(0, 10))
 
     img_win.bind("<Escape>", close_all)
     txt_win.bind("<Escape>", close_all)
-    if not adjust_mode:
-        img_label.bind("<Button-1>", close_all)
+    # if not adjust_mode:
+    #     img_label.bind("<Button-1>", close_all)
 
     img_win.protocol("WM_DELETE_WINDOW", close_all)
     txt_win.protocol("WM_DELETE_WINDOW", close_all)

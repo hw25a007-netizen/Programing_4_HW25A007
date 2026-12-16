@@ -69,6 +69,7 @@ def get_tasks_api():
             "task_name": row[1],
             "priority": row[2],
             "remind_date": remind_str,   # 未設定なら null
+            "completed" : row[5]
         })
         
     # 綺麗に整形したデータをJSONとしてHTMLに返却
@@ -85,8 +86,6 @@ def delete_task_api():
 
         print(f"--- [デバッグ] HTMLから届いた値: {task_id} ---")
 
-        # ★ あなたの既存の「登録用関数」を実行
-        # ※もし関数名や引数の順番が違う場合は、お持ちの関数に合わせて書き換えてください！
         task_name = sqlAction.mysql_DeleteTask(task_id)
         print("task_name : ",task_name)
         
@@ -94,6 +93,27 @@ def delete_task_api():
 
     except Exception as e:
         print("====== [重要] DELETE 処理でエラーが発生しました ======")
+        traceback.print_exc()
+        print("========================================================")
+        return jsonify({"error": str(e)}), 500
+
+@app.route('/api/tasks', methods=['PATCH'])
+def submit_task_api():
+    try:
+        data = request.get_json()
+        
+        # HTML（JavaScript）から届いたデータ
+        task_id = data.get('task_id')
+
+        print(f"--- [デバッグ] HTMLから届いた値: {task_id} ---")
+
+        task_name = sqlAction.mysql_SubmitTask(task_id,1)
+        print("task_name : ",task_name)
+        
+        return jsonify({'status': 'success','name':task_name}), 201
+
+    except Exception as e:
+        print("====== [重要] SUBMIT 処理でエラーが発生しました ======")
         traceback.print_exc()
         print("========================================================")
         return jsonify({"error": str(e)}), 500

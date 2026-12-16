@@ -40,7 +40,7 @@ def mysql_AddTask(name, priority, remind):
 
     # remind が None なら NULL として入る（プレースホルダのメリット）
     cursor.execute(
-        "INSERT INTO Tasks VALUES(NULL, %s, %s, %s, DEFAULT)",
+        "INSERT INTO Tasks VALUES(NULL, %s, %s, %s, DEFAULT,0)",
         (name, priority, remind)
     )
     conn.commit()
@@ -62,6 +62,26 @@ def mysql_DeleteTask(task_id):
     row = cursor.fetchone()
     task_name = row[0] if row else ""   # タプルのリストではなく文字列で返す
     cursor.execute("DELETE FROM Tasks WHERE task_id = %s", (task_id,))
+    conn.commit()
+
+    cursor.close()
+    conn.close()
+
+    return task_name
+
+#タスク完了
+def mysql_SubmitTask(task_id,comlpete = 1):
+    conn = mysql.connector.connect(
+        host="localhost",
+        user="root",
+        database="Task_ScheduleData",
+    )
+    cursor = conn.cursor()
+
+    cursor.execute("SELECT task_name FROM Tasks WHERE task_id = %s", (task_id,))
+    row = cursor.fetchone()
+    task_name = row[0] if row else ""   # タプルのリストではなく文字列で返す
+    cursor.execute("UPDATE Tasks SET task_complete = %s WHERE task_id = %s", (comlpete,task_id,))
     conn.commit()
 
     cursor.close()

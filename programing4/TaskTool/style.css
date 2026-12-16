@@ -61,6 +61,11 @@ li.over {
     background: #ffe0e0;
 }
 
+li.completed {
+    border-left-color: #00eaff;
+    background: #d4f2f5;
+}
+
 .text-data {
     width: 100%;
 }
@@ -68,12 +73,14 @@ li.over {
 .delete-button {
     height: auto;
     margin-left: 5px;
+    margin-bottom: 5px;
     background: #ff7777;
 }
 
 .submit {
     height: auto;
     margin-left: 5px;
+    margin-bottom: 5px;
     background: #007bff
 }
 
@@ -87,14 +94,28 @@ li.over {
     margin-right: 5px;
 }
 
+.submit-dialog {
+    width: 70%;
+    border-radius: 2%;
+    border-color: blue;
+}
+
+.submit-dialog button {
+    margin-right: 5px;
+}
+
 .delete-submit {
     background-color: #ff7777;
     width: 30%;
 }
 
-.delete-dialog buttons {
+.horizontal-buttons {
     display: flex;
     margin-right: auto;
+}
+
+.horizontal-buttons button {
+    margin-right: 5px;
 }
 
 .sort-buttons {

@@ -1,11 +1,13 @@
 // JavaScript
 
 const API_URL = 'http://localhost:5000/api/tasks';
-const dialog = document.getElementById('delete-dialog');
+const delete_dialog = document.getElementById('delete-dialog');
+const submit_dialog = document.getElementById('submit-dialog');
 const taskList = document.getElementById('taskList');
 const PRIORITY_LABEL = { 1: "高", 2: "中", 3: "低" };
 
 let delete_id = -1;
+let submit_id = -1;
 let tasks_json;
 let sort_mode = {
     mode: 0,
@@ -61,7 +63,9 @@ function showTask() {
 
         const li = document.createElement('li');
 
-        if (isOverdue(task.remind_date)) {
+        if (task.completed) {
+            li.classList.add('completed');
+        } else if (isOverdue(task.remind_date)) {
             li.classList.add('over');
         }
 
@@ -74,7 +78,8 @@ function showTask() {
         const prio = document.createTextNode(` [優先度: ${priority ?? '不明'}]`);
 
         const small = document.createElement('small');
-        small.textContent = `リマインド: ${formatRemind(task.remind_date)}`;
+        small.textContent = `リマインド: ${formatRemind(task.remind_date)} ステータス:${task.completed ? "完了" : "未完了"}`;
+
 
         info.append(strong, prio, document.createElement('br'), small);
 
@@ -88,7 +93,7 @@ function showTask() {
         sub.className = 'submit';
         sub.textContent = '完了';
         sub.addEventListener('click', () => {         // ← onclick文字列をやめる
-            delete_check_dialog(task.task_name, task.id);
+            submit_check_dialog(task.task_name, task.id);
         });
 
         li.append(info, sub, btn);
@@ -186,15 +191,42 @@ function delete_check_dialog(name, id) {
     p.textContent = `${name} を削除しますか？`;        // innerHTML → textContent
     text.appendChild(p);
 
-    dialog.showModal();
+    delete_dialog.showModal();
 }
 
 //削除確認の結果取得
-dialog.addEventListener('close', (e) => {
-    result = dialog.returnValue;
+delete_dialog.addEventListener('close', (e) => {
+    result = delete_dialog.returnValue;
     if (result) {
         if (result === "submit") {
             taskDelete();
+        } else if (result === "cancel") {
+
+        }
+        e.preventDefault();
+    }
+})
+
+//完了確認ダイアログ
+function submit_check_dialog(name, id) {
+    submit_id = id;
+
+    const text = document.getElementById('check-text-s');
+    text.replaceChildren();                           // 既存の子要素をまとめて削除
+
+    const p = document.createElement('p');
+    p.textContent = `${name} 完了した？`;        // innerHTML → textContent
+    text.appendChild(p);
+
+    submit_dialog.showModal();
+}
+
+//完了確認の結果取得
+submit_dialog.addEventListener('close', (e) => {
+    result = submit_dialog.returnValue;
+    if (result) {
+        if (result === "submit") {
+            taskSubmit();
         } else if (result === "cancel") {
 
         }
@@ -225,5 +257,28 @@ async function taskDelete() {
     } catch (error) {
         console.error('通信エラー:', error);
     }
+};
 
+//タスク完了
+async function taskSubmit() {
+    const taskData = {
+        task_id: submit_id
+    };
+
+    try {
+        const response = await fetch(API_URL, {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(taskData)
+        });
+        data = await response.json();
+
+        if (response.ok) {
+            loadTasks();
+        } else {
+            alert('処理に失敗しました。');
+        }
+    } catch (error) {
+        console.error('通信エラー:', error);
+    }
 };
