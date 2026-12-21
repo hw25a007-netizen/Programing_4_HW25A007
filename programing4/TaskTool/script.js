@@ -63,12 +63,6 @@ function showTask() {
 
         const li = document.createElement('li');
 
-        if (task.completed) {
-            li.classList.add('completed');
-        } else if (isOverdue(task.remind_date)) {
-            li.classList.add('over');
-        }
-
         const info = document.createElement('div');
         info.className = 'text-data';
 
@@ -79,7 +73,6 @@ function showTask() {
 
         const small = document.createElement('small');
         small.textContent = `リマインド: ${formatRemind(task.remind_date)} ステータス:${task.completed ? "完了" : "未完了"}`;
-
 
         info.append(strong, prio, document.createElement('br'), small);
 
@@ -92,9 +85,19 @@ function showTask() {
         const sub = document.createElement('button');
         sub.className = 'submit';
         sub.textContent = '完了';
-        sub.addEventListener('click', () => {         // ← onclick文字列をやめる
-            submit_check_dialog(task.task_name, task.id);
-        });
+
+        if (!task.completed) {
+            if (isOverdue(task.remind_date)) {
+                li.classList.add('over');
+
+            }
+            sub.addEventListener('click', () => {         // ← onclick文字列をやめる
+                submit_check_dialog(task.task_name, task.id);
+            });
+        } else {
+            li.classList.add('completed');
+            sub.classList.add('completed');
+        }
 
         li.append(info, sub, btn);
         taskList.appendChild(li);

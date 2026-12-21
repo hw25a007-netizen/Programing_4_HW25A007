@@ -7,7 +7,7 @@ body {
 }
 
 .container {
-    max-width: 1000px;
+    max-width: 1200px;
     background: #c59a00;
     padding: 20px;
     border-radius: 8px;
@@ -82,6 +82,13 @@ li.completed {
     margin-left: 5px;
     margin-bottom: 5px;
     background: #007bff
+}
+
+.submit.completed {
+    height: auto;
+    margin-left: 5px;
+    margin-bottom: 5px;
+    background: gray;
 }
 
 .delete-dialog {
