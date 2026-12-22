@@ -26,7 +26,7 @@ def run_test():
             task_name=name,
             priority_label=label,
             remind_time=remind,
-            pattern_index=2,
+            pattern_index=None,
             adjust_mode=True  # ← これをTrueにする
         )
 

@@ -104,7 +104,7 @@ def mysql_RemindCheck():
 
     cursor.execute(
         "SELECT task_name, task_prio, task_remindTime FROM Tasks "
-        "WHERE task_remindTime IS NOT NULL AND task_remindTime >= %s AND task_remindTime < %s",
+        "WHERE task_remindTime IS NOT NULL AND task_remindTime >= %s AND task_remindTime < %s AND task_complete = 0",
         (start, end)
     )
     results = cursor.fetchall()   # [(name, priority, remind_date), ...] 該当なしなら []

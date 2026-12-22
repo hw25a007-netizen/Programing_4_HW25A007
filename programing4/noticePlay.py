@@ -7,10 +7,16 @@ import tkinter as tk
 from PIL import Image, ImageTk,ImageSequence
 import random
 import os
+import sys
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 IMAGE_DIR = os.path.join(BASE_DIR, "Image")
 #Macへ通知を飛ばす
+
+def resource_path(relative_path):
+    """PyInstallerでバイナリ化した後のパスと通常の実行パスを両立する"""
+    base_path = getattr(sys, '_MEIPASS', os.path.dirname(os.path.abspath(__file__)))
+    return os.path.join(base_path, relative_path)
 
 def _esc(s):
     """AppleScript文字列リテラル用にエスケープ"""
@@ -267,21 +273,21 @@ def remind_with_pointer(
 # 画像とテキスト位置のパターン一覧（好きなだけ追加可能）
 REMIND_PATTERNS = [
     {
-        "image_path": os.path.join(IMAGE_DIR,"eureka!.jpeg"),
+        "image_path": resource_path(os.path.join(IMAGE_DIR,"eureka!.jpeg")),
         "text_x": 930,
         "text_y": 220,
         "text_w": 450,
         "text_h": 240,
     },
     {
-        "image_path": os.path.join(IMAGE_DIR,"Just_Do_it.gif"),
+        "image_path": resource_path(os.path.join(IMAGE_DIR,"Just_Do_it.gif")),
         "text_x": 250,
         "text_y": 325,
         "text_w": 450,
         "text_h": 240,
     },
     {
-        "image_path": os.path.join(IMAGE_DIR,"anger_this.jpeg"),
+        "image_path": resource_path(os.path.join(IMAGE_DIR,"anger_this.jpeg")),
         "text_x": 1017,
         "text_y": 105,
         "text_w": 450,

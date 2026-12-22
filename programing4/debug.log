@@ -64730,3 +64730,214 @@ FileNotFoundError: [Errno 2] No such file or directory: '/Image/Just_Do_it.gif'
 <======= Running : 2026/12/22 11:37 =========>
 
 <========= Running End ==========>
+
+<======= Running : 2026/12/22 11:38 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:39 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:40 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:41 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:42 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:43 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:44 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:45 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:46 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:47 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:48 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:49 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:50 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:51 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:52 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:53 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:54 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:55 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:56 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:57 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:58 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 11:59 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:00 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:01 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:02 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:03 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:04 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:05 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:06 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:07 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:08 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:09 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:10 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:11 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:12 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:13 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:14 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:15 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:16 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:17 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:18 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:19 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:20 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:21 =========>
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 772, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '== 0' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/main.py", line 34, in <module>
+    for name, priority, remind in sqlAction.mysql_RemindCheck():
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hw25a007/Desktop/GitHub/Programing_4_HW25A007/programing4/sqlAction.py", line 105, in mysql_RemindCheck
+    cursor.execute(
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/cursor_cext.py", line 353, in execute
+    self._connection.cmd_query(
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 781, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '== 0' at line 1
+
+<======= Running : 2026/12/22 12:22 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:23 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:24 =========>
+
+<========= Running End ==========>
+
+<======= Running : 2026/12/22 12:25 =========>
+
+<========= Running End ==========>
