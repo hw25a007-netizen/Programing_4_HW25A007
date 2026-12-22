@@ -97,6 +97,7 @@ function showTask() {
         } else {
             li.classList.add('completed');
             sub.classList.add('completed');
+            sub.textContent = '完了済み';
         }
 
         li.append(info, sub, btn);
